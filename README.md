@@ -1,2 +1,2 @@
-# nosso-mapa-financeiro-Copiar
+# nosso-mapa-financeiro
 Painel financeiro compartilhado da família
